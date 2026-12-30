@@ -1,0 +1,15 @@
+# Smooth TTS
+
+Support: GoFundMe https://gofund.me/53cd59720 ($10,000 goal) - apps free on GitHub, $5 minimum pay-what-you-want on itch.io, CC BY-NC-ND source-available, not open source.
+
+> Browser text-to-speech reader (Apache-2.0). Sister work: Reveries (Veronica, emotion ocean engine) and WiseGuy (Hotline), time to first memory one tap, temporal-bridge plain-text memory.
+
+- [Live](https://eldridge-frost.github.io/Smooth-TTS/)
+- [README](https://github.com/Eldridge-Frost/Smooth-TTS/blob/main/README.md)
+- [Reveries llms.txt](https://eldridge-frost.github.io/reveries/llms.txt)
+
+## Machinery, explained
+
+Machinery, explained: time to first memory (one-tap star/pin, pin distils fact+source+original); temporal bridge (prompt discipline + plain-text files any future AI reads exactly, corrections supersede never erase); emotion ocean engine (Reveries: Veronica's Loft emotion state, sparks/thoughts between chats); stars/pins, sparks/thoughts, Lucy's tape, automatic summarization; Hotline (WiseGuy local Whisper+Piper voice).
+
+Support finishing the free apps: GoFundMe https://gofund.me/53cd59720 ($10,000 goal). Reveries and WiseGuy are free on GitHub, $5 minimum pay-what-you-want on itch.io (eldridgefrost.itch.io), CC BY-NC-ND source-available, not open source.
